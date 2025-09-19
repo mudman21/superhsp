@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tags on My Blog</title>
+    <link>http://localhost:1313/tags/</link>
+    <description>Recent content in Tags on My Blog</description>
+    <generator>Hugo</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Fri, 19 Sep 2025 15:00:00 +0900</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>HSP</title>
+      <link>http://localhost:1313/tags/hsp/</link>
+      <pubDate>Fri, 19 Sep 2025 15:00:00 +0900</pubDate>
+      <guid>http://localhost:1313/tags/hsp/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>세대갈등</title>
+      <link>http://localhost:1313/tags/%EC%84%B8%EB%8C%80%EA%B0%88%EB%93%B1/</link>
+      <pubDate>Fri, 19 Sep 2025 15:00:00 +0900</pubDate>
+      <guid>http://localhost:1313/tags/%EC%84%B8%EB%8C%80%EA%B0%88%EB%93%B1/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>업무</title>
+      <link>http://localhost:1313/tags/%EC%97%85%EB%AC%B4/</link>
+      <pubDate>Fri, 19 Sep 2025 15:00:00 +0900</pubDate>
+      <guid>http://localhost:1313/tags/%EC%97%85%EB%AC%B4/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>태블릿</title>
+      <link>http://localhost:1313/tags/%ED%83%9C%EB%B8%94%EB%A6%BF/</link>
+      <pubDate>Fri, 19 Sep 2025 15:00:00 +0900</pubDate>
+      <guid>http://localhost:1313/tags/%ED%83%9C%EB%B8%94%EB%A6%BF/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

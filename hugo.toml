@@ -1,0 +1,65 @@
+baseURL = 'http://localhost:1313'
+languageCode = 'ko-kr'
+title = 'My Blog'
+theme = 'hugo.386k'
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "Posts"
+    url = "/posts/"
+    weight = 20
+  
+  [[menu.main]]
+    identifier = "categories"
+    name = "Categories"
+    url = "/categories/"
+    weight = 30
+    
+  [[menu.main]]
+    identifier = "tags"
+    name = "Tags"
+    url = "/tags/"
+    weight = 40
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[params]
+  # The name to display as main title in the home page
+  mainpagetitle = "SUPER HSP의 블로그"
+
+  # The subtitle to display under the title in the home page
+  mainpagesubtitle = "초민감, 예민한 사람의 블로그입니다. 공감을 기대하지 않지만 아무런 관심이 없으면 그건 그거대로 서운해요" 
+
+  # The description of your website. It will be used as description metadata
+  mainpagedesc = "HSP(Highly Sensitive Person)란 신경계가 다른 사람들보다 선천적으로 더 민감하여 외부 자극을 깊이 처리하는 기질을 가진 사람을 의미합니다."
+
+  # The name to display in the copyright section in the footer
+  copyrightname = ""
+
+  # The url to use as link in the copyright name in the footer. Leave empty to use none.
+  copyrighturl = ""
+
+  # Show the "built on Hugo" disclaimer
+  showhugo = true
+
+  # Urls for social networks
+  facebook = ""
+  twitter = ""
+  linkedin = ""
+  github = ""
+  gitlab = ""
+  youtube = ""
+  instagram = ""
+  mastodon = ""
+
+  # Enables or disables the loading animations. false activates them. Default is false.
+  loadfastload = true
+
+  # Sets the speed for the page loading effect. Default is 1.0.
+  loadspeed = 1.0
+
+  # Enables or disables the second flyby cursor. Default is false.
+  loadspinning = true

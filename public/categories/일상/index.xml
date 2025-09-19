@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>일상 on My Blog</title>
+    <link>http://localhost:1313/categories/%EC%9D%BC%EC%83%81/</link>
+    <description>Recent content in 일상 on My Blog</description>
+    <generator>Hugo</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Fri, 19 Sep 2025 15:00:00 +0900</lastBuildDate>
+    <atom:link href="http://localhost:1313/categories/%EC%9D%BC%EC%83%81/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>태블릿으로 일하는 것은 쉽지 않다</title>
+      <link>http://localhost:1313/posts/%ED%83%9C%EB%B8%94%EB%A6%BF%EC%9C%BC%EB%A1%9C-%EC%9D%BC%ED%95%98%EB%8A%94-%EA%B2%83%EC%9D%80-%EC%89%BD%EC%A7%80-%EC%95%8A%EB%8B%A4/</link>
+      <pubDate>Fri, 19 Sep 2025 15:00:00 +0900</pubDate>
+      <guid>http://localhost:1313/posts/%ED%83%9C%EB%B8%94%EB%A6%BF%EC%9C%BC%EB%A1%9C-%EC%9D%BC%ED%95%98%EB%8A%94-%EA%B2%83%EC%9D%80-%EC%89%BD%EC%A7%80-%EC%95%8A%EB%8B%A4/</guid>
+      <description>&lt;p&gt;일부 고위 관리직의 인물들의 나이가 많고, 구성원 중 구세대의 사람들의 비율이 많다면, 팬을 들고 태블릿을 바라보며 일을 하거나 멍때리며 뭔가를 구상하는 행위를 하기란 사실 쉽지 않다.&lt;/p&gt;&#xA;&lt;p&gt;이건 그들의 실제 마인드가 구시대적이라거나, 시대에 떨어지기 때문인 경우도 있지만, 그와 별개로 그들에 대한 나의 인식, 선입견, 그리고 그들을 대하는 나의 관성적인 태도의 문제이기도 하다.&lt;/p&gt;&#xA;&lt;p&gt;막상 이야기를 나눠보면 실제 나이드신 분들은 틀에서 벗어나고 오히려 자유롭기를 바라지만(물론 수사적인 표현일뿐인 경우도 있음), 학창시절부터 그 세대들의 눈치를 보며 자연스럽게 체득하게 된 &amp;lsquo;그들의 눈밖에 나지 않는 방법&amp;rsquo;을 무의식적으로 신경쓰며 스스로에게 족쇄를 매게 되어 일하는 척만 하게 되기도 한다.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

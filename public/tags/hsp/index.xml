@@ -9,6 +9,13 @@
     <lastBuildDate>Fri, 19 Sep 2025 15:00:00 +0900</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/hsp/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>노션보단 옵시디언</title>
+      <link>http://localhost:1313/posts/%ED%99%95%EC%8B%A4%ED%9E%88-%EC%98%B5%EC%8B%9C%EB%94%94%EC%96%B8%EC%9D%B4-%EC%A1%B0%EA%B8%88-%EB%8D%94-%EB%B9%A0%EB%A6%BF%EB%B9%A0%EB%A6%BF%ED%95%98%EA%B8%B4-%ED%95%A8/</link>
+      <pubDate>Fri, 19 Sep 2025 15:00:00 +0900</pubDate>
+      <guid>http://localhost:1313/posts/%ED%99%95%EC%8B%A4%ED%9E%88-%EC%98%B5%EC%8B%9C%EB%94%94%EC%96%B8%EC%9D%B4-%EC%A1%B0%EA%B8%88-%EB%8D%94-%EB%B9%A0%EB%A6%BF%EB%B9%A0%EB%A6%BF%ED%95%98%EA%B8%B4-%ED%95%A8/</guid>
+      <description>&lt;p&gt;노션에 비해 빠릿빠릿함. 물론 애플에서 편집하는건 좀 오류가 있는듯하긴 한데,  동기화되면서도 쓸데없는 기능이 없어서 빠릿하다는 점은 굉장히 이점으로 작용함. 또한 아예 폴더에 들어가서 문서를 생성하는 방식이 아니라 만들어놓고 이동시키는 방식이라는 점도 마음에 듦. 노션은 쓸데없는 기능이 많아지면서 느려졌음. 요즘 ai기능을 모두 필수인듯 이야기하다보니 노션도 그 흐름에 맞춰 기능을 추가하는 듯 하지만 나에게는 좀 덕지덕지 누더기같은 느낌이 듦. 난 그보다는 빠르고 내가 필요한 기능만 사용할 수 있는게 훨씬 필요함.&lt;/p&gt;&#xA;&lt;p&gt;거기다 내가 따로 분류를 하지 않아도 자동으로 해시태그를 달아주거나 폴더에 정리를 해준다면 더 좋을 것 같은데 그런게 아직 안되는 건 좀 아쉬움.&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>태블릿으로 일하는 것은 쉽지 않다</title>
       <link>http://localhost:1313/posts/%ED%83%9C%EB%B8%94%EB%A6%BF%EC%9C%BC%EB%A1%9C-%EC%9D%BC%ED%95%98%EB%8A%94-%EA%B2%83%EC%9D%80-%EC%89%BD%EC%A7%80-%EC%95%8A%EB%8B%A4/</link>
       <pubDate>Fri, 19 Sep 2025 15:00:00 +0900</pubDate>
